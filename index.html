@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/pokeball_bg.svg">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="global_var.js"></script>
+    <script defer src="api_utility.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body onload="init()">
+    <!-- Loadingscreen (checklist: Userfeedback beim Laden) -->
+    <div id="loadingOverlay" class="loading-overlay d-none" role="status" aria-label="Loading Pokémon">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header: Logo, Titel, Suchleiste (checklist 7) -->
+    <header class="header">
+        <div class="header-content">
+            <div class="header-brand">
+                <img class="header-logo" src="assets/img/da_logo.svg" alt="">
+                <h1>Pokédex</h1>
+            </div>
+            <div class="search-box">
+                <input id="searchInput" type="text" aria-label="Search Pokémon"
+                    placeholder="Search Pokémon (min. 3 letters)..."
+                    oninput="handleSearchInput()">
+                <button id="searchBtn" class="search-btn" aria-label="Search Pokémon"
+                    onclick="searchPokemons()" disabled>Search</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Listenansicht: ungeordnete Liste (checklist 6) -->
+    <main class="main-content">
+        <ul id="content" class="pokemon-grid"></ul>
+        <div class="btn-container">
+            <button id="loadMoreBtn" class="load-more-btn" aria-label="Load more Pokémon"
+                onclick="loadAndShowPkm()">Load more</button>
+        </div>
+    </main>
+
+    <!-- Große Ansicht / Overlay (checklist 2) -->
+    <dialog id="detailDialog" class="detail-dialog" aria-label="Pokémon details">
+        <div id="detailCard" class="detail-card"></div>
+    </dialog>
+</body>
+</html>
+
