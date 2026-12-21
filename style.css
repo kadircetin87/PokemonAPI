@@ -3,6 +3,8 @@
     --text-dark: #2b292c;
     --white: #ffffff;
     --overlay-light: rgb(255 255 255 / 85%);
+    --card-radius: 16px;
+    --badge-bg: rgb(255 255 255 / 25%);
 }
 
 * {
@@ -86,6 +88,89 @@ body {
     border-radius: 24px;
     background-color: var(--white);
     color: var(--main-red);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.main-content {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.pokemon-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.pkm-item {
+    display: flex;
+}
+
+.pokemon-card {
+    width: 100%;
+    border: none;
+    border-radius: var(--card-radius);
+    padding: 16px;
+    background-color: var(--white);
+    color: var(--text-dark);
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.pkm-id {
+    font-size: 16px;
+}
+
+.pkm-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.pkm-name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.type-badge {
+    padding: 2px 10px;
+    border-radius: 12px;
+    background-color: var(--badge-bg);
+    font-size: 16px;
+}
+
+.type-badge img {
+    width: 18px;
+    height: 18px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+.load-more-btn {
+    padding: 12px 32px;
+    border: none;
+    border-radius: 24px;
+    background-color: var(--main-red);
+    color: var(--white);
     font-size: 16px;
     font-weight: 700;
     cursor: pointer;

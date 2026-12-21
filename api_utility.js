@@ -1,4 +1,3 @@
-// Önbellekte varsa oradan döndürür, yoksa fetch edip saklar.
 async function loadPkm(url) {
     if (cachedPkm[url]) return cachedPkm[url];
     try {
@@ -11,13 +10,11 @@ async function loadPkm(url) {
     }
 }
 
-// start'tan end'e kadar Pokémon'ları (liste + detay) yükler.
 async function loadPkms(start, end) {
-    let url = `https://pokeapi.co/api/v2/pokemon?limit=${end - start}&offset=${start}`;
-    let listData = await loadPkm(url);
     let pkmList = [];
-    for (let i = 0; i < listData.results.length; i++) {
-        pkmList[i] = await loadPkm(listData.results[i].url);
+    if (end > popularNames.length) end = popularNames.length;
+    for (let i = start; i < end; i++) {
+        pkmList[i - start] = await loadPkm(PKM_API + popularNames[i]);
     }
     return pkmList;
 }

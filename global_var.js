@@ -1,12 +1,16 @@
-// Güncel ekrandaki Pokémon listesi (tüm yüklenenler)
 let currentPkmList = [];
-
-// Sonraki yüklemenin kaçıncı Pokémon'dan başlayacağı
 let listStart = 0;
-
-// Bir seferde kaç Pokémon yüklenecek (checklist: 20–40)
 const PKM_PER_PAGE = 20;
-
-// Önbellek: URL -> veri (aynı URL ikinci kez fetch edilmez)
 let cachedPkm = {};
+const PKM_API = "https://pokeapi.co/api/v2/pokemon/";
+let popularNames = [
+    "pikachu", "charizard", "bulbasaur", "squirtle", "mewtwo",
+    "mew", "eevee", "gengar", "snorlax", "lucario",
+    "greninja", "garchomp", "dragonite", "rayquaza", "gyarados",
+    "arcanine", "gardevoir", "jigglypuff", "psyduck", "magikarp",
+    "ditto", "lapras", "alakazam", "machamp", "tyranitar",
+    "sceptile", "blaziken", "swampert", "infernape", "empoleon",
+    "togepi", "meowth", "onix", "scyther", "umbreon",
+    "absol", "suicune", "groudon", "dialga", "palkia"
+];
 
