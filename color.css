@@ -1,0 +1,63 @@
+:root {
+    --type-bug: #afc836;
+    --type-dark: #9298a4;
+    --type-dragon: #0180c7;
+    --type-electric: #fbe273;
+    --type-fairy: #f3a7e7;
+    --type-fighting: #e74347;
+    --type-fire: #fbae46;
+    --type-flying: #a6c2f2;
+    --type-ghost: #7773d4;
+    --type-grass: #5ac178;
+    --type-ground: #d29463;
+    --type-ice: #8cddd4;
+    --type-normal: #a3a49e;
+    --type-poison: #c261d4;
+    --type-psychic: #fe9f92;
+    --type-rock: #d7cd90;
+    --type-steel: #58a6aa;
+    --type-water: #6cbde4;
+}
+
+.bg-bug { background-color: var(--type-bug); }
+.bg-dark { background-color: var(--type-dark); }
+.bg-dragon { background-color: var(--type-dragon); }
+.bg-electric { background-color: var(--type-electric); }
+.bg-fairy { background-color: var(--type-fairy); }
+.bg-fighting { background-color: var(--type-fighting); }
+.bg-fire { background-color: var(--type-fire); }
+.bg-flying { background-color: var(--type-flying); }
+.bg-ghost { background-color: var(--type-ghost); }
+.bg-grass { background-color: var(--type-grass); }
+.bg-ground { background-color: var(--type-ground); }
+.bg-ice { background-color: var(--type-ice); }
+.bg-normal { background-color: var(--type-normal); }
+.bg-poison { background-color: var(--type-poison); }
+.bg-psychic { background-color: var(--type-psychic); }
+.bg-rock { background-color: var(--type-rock); }
+.bg-steel { background-color: var(--type-steel); }
+.bg-water { background-color: var(--type-water); }
+
+.bg-bug,
+.bg-electric,
+.bg-fairy,
+.bg-flying,
+.bg-grass,
+.bg-ground,
+.bg-ice,
+.bg-normal,
+.bg-rock,
+.bg-steel {
+    color: var(--text-dark);
+}
+
+.bg-dark,
+.bg-dragon,
+.bg-fighting,
+.bg-fire,
+.bg-ghost,
+.bg-poison,
+.bg-psychic,
+.bg-water {
+    color: var(--white);
+}
