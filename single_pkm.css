@@ -1,0 +1,11 @@
+.pkm-name {
+    text-transform: uppercase;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-4px);
+}
+
+.pokemon-card:hover .pkm-img {
+    transform: scale(1.08);
+}

@@ -15,19 +15,19 @@ function renderList() {
     let contentBox = document.getElementById("content");
     let html = "";
     for (let i = 0; i < currentPkmList.length; i++) {
-        html += renderPkmCard(currentPkmList[i]);
+        html += renderPkmCard(currentPkmList[i], i);
     }
     contentBox.innerHTML = html;
 }
 
-function renderPkmCard(pkm) {
+function renderPkmCard(pkm, index) {
     let mainType = pkm.types[0].type.name;
     return `
         <li class="pkm-item">
-            <button class="pokemon-card bg-${mainType}" aria-label="Show details of ${pkm.name}">
+            <button class="pokemon-card bg-${mainType}" aria-label="Show details of ${pkm.name}" onclick="openDetail(${index})">
                 <span class="pkm-id">#${pkm.id}</span>
                 <img class="pkm-img" src="${getPkmImage(pkm)}" alt="${pkm.name}">
-                <span class="pkm-name">${pkm.name.toUpperCase()}</span>
+                <span class="pkm-name">${pkm.name}</span>
                 <span class="types">${createTypesHTML(pkm.types)}</span>
             </button>
         </li>

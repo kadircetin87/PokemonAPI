@@ -7,9 +7,13 @@
     <link rel="icon" type="image/svg+xml" href="assets/img/pokeball_bg.svg">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="color.css">
+    <link rel="stylesheet" href="single_pkm.css">
+    <link rel="stylesheet" href="scrollbar.css">
+    <link rel="stylesheet" href="detail_view/detail_view.css">
     <script defer src="global_var.js"></script>
     <script defer src="api_utility.js"></script>
     <script defer src="script.js"></script>
+    <script defer src="detail_view/pkm_detailview.js"></script>
 </head>
 <body onload="init()">
     <!-- Loadingscreen (checklist: Userfeedback beim Laden) -->
@@ -44,7 +48,8 @@
     </main>
 
     <!-- Große Ansicht / Overlay (checklist 2) -->
-    <dialog id="detailDialog" class="detail-dialog" aria-label="Pokémon details">
+    <dialog id="detailDialog" class="detail-dialog" aria-label="Pokemon details"
+        onclick="closeDetailOnBackdrop(event)" onclose="detailOnClose()">
         <div id="detailCard" class="detail-card"></div>
     </dialog>
 </body>

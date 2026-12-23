@@ -1,5 +1,6 @@
 let currentPkmList = [];
 let listStart = 0;
+let detailIndex = 0;
 const PKM_PER_PAGE = 20;
 let cachedPkm = {};
 const PKM_API = "https://pokeapi.co/api/v2/pokemon/";
